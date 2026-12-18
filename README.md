@@ -20,7 +20,7 @@
 <br/>  
 <br/> 
    -->
-<p align="center">   
+
 <a href="https://github.com/Just-Luca">
     <img src="https://github-stats-alpha.vercel.app/api?username=Just-Luca&cc=22272e&tc=37BCF6&ic=fff&bc=0000">
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Just-Luca&layout=compact&langs_count=8&theme=algolia"/>
